@@ -750,6 +750,34 @@
       "title": "SketchStep",
       "type": "object"
     },
+    "SlotSourcePolicy": {
+      "additionalProperties": false,
+      "description": "Provenance constraint on how a slot value may be supplied in consumer runs.",
+      "properties": {
+        "mode": {
+          "default": "any",
+          "enum": [
+            "any",
+            "verified_step",
+            "pinned_material_lineage"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "allowed_method_ids": {
+          "default": [],
+          "items": {
+            "format": "uuid",
+            "type": "string"
+          },
+          "maxItems": 32,
+          "title": "Allowed Method Ids",
+          "type": "array"
+        }
+      },
+      "title": "SlotSourcePolicy",
+      "type": "object"
+    },
     "SourceEntry": {
       "additionalProperties": false,
       "description": "出处表的一行（第 8.2、9.1 节）：建议里的一格出自哪里。\n\nidea：创意里逐字的一句（quote，knowlab 核它逐字出现在这一版创意里）；\nanswer：某个答过的缺口（ref 是它的 id）；proposal：AI 的提议，作者接受时页面\n照实标「这是 AI 的提议」。",
@@ -925,6 +953,17 @@
           ],
           "title": "On Missing",
           "type": "string"
+        },
+        "source_policy": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SlotSourcePolicy"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
         }
       },
       "required": [
