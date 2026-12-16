@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contracts.sunmoonai.com/knowlab/knowbot-test-run/v1/trial-permission.schema.json",
+  "additionalProperties": false,
+  "properties": {
+    "run_id": {
+      "pattern": "^[A-Za-z0-9._:-]{8,128}$",
+      "title": "Run Id",
+      "type": "string"
+    },
+    "interaction_id": {
+      "format": "uuid",
+      "title": "Interaction Id",
+      "type": "string"
+    },
+    "case_id": {
+      "pattern": "^[A-Za-z0-9._-]{1,64}$",
+      "title": "Case Id",
+      "type": "string"
+    },
+    "approval_kind": {
+      "const": "codex",
+      "title": "Approval Kind",
+      "type": "string"
+    },
+    "subject_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Subject Digest",
+      "type": "string"
+    },
+    "target_state_version": {
+      "minimum": 0,
+      "title": "Target State Version",
+      "type": "integer"
+    },
+    "expires_at": {
+      "format": "date-time",
+      "title": "Expires At",
+      "type": "string"
+    },
+    "subject": {
+      "additionalProperties": true,
+      "title": "Subject",
+      "type": "object"
+    },
+    "choices": {
+      "items": {
+        "enum": [
+          "accept",
+          "decline",
+          "cancel"
+        ],
+        "type": "string"
+      },
+      "maxItems": 3,
+      "title": "Choices",
+      "type": "array"
+    },
+    "decision": {
+      "anyOf": [
+        {
+          "enum": [
+            "accept",
+            "decline",
+            "cancel"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Decision"
+    }
+  },
+  "required": [
+    "run_id",
+    "interaction_id",
+    "case_id",
+    "approval_kind",
+    "subject_digest",
+    "target_state_version",
+    "expires_at",
+    "subject",
+    "choices",
+    "decision"
+  ],
+  "title": "Author trial permission",
+  "type": "object"
+}

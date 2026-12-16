@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contracts.sunmoonai.com/knowlab/knowbot-test-run/v1/trial-permission-decision.schema.json",
+  "additionalProperties": false,
+  "properties": {
+    "approval_kind": {
+      "const": "codex",
+      "title": "Approval Kind",
+      "type": "string"
+    },
+    "case_id": {
+      "pattern": "^[A-Za-z0-9._-]{1,64}$",
+      "title": "Case Id",
+      "type": "string"
+    },
+    "subject_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Subject Digest",
+      "type": "string"
+    },
+    "target_state_version": {
+      "minimum": 0,
+      "title": "Target State Version",
+      "type": "integer"
+    },
+    "decision": {
+      "enum": [
+        "accept",
+        "decline",
+        "cancel"
+      ],
+      "title": "Decision",
+      "type": "string"
+    },
+    "owner_subject": {
+      "pattern": "^[A-Za-z0-9._:@-]{1,512}$",
+      "title": "Owner Subject",
+      "type": "string"
+    }
+  },
+  "required": [
+    "approval_kind",
+    "case_id",
+    "subject_digest",
+    "target_state_version",
+    "decision",
+    "owner_subject"
+  ],
+  "title": "Author trial permission decision",
+  "type": "object"
+}

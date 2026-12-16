@@ -1,5 +1,7 @@
 # knowlab 的契约
 
+作者在工坊④按申请和试跑原问题查 Codex 许可。KnowLab 用 `GET …/test-runs/{run_id}/permissions/{interaction_id}` 取得原选项或已存决定，用同址 `POST` 提交作者选择。运行方核作者、用例、原状态版本和摘要。代测经办端只查等待进度。普通 `/answers` 只收澄清和资料答复。
+
 | 目录或文件 | 角色 | 说明 |
 | --- | --- | --- |
 | `knowbot-test-run/v1/` | **提供方（真源）** | 运行方跑测试的契约（SDD 0027 决定 12）。由后端 `app/domain/knowbots/test_run.py` 的模型生成：在 `knowlab-backend/app` 下 `python -m app.domain.knowbots.schema`；测试核文件与模型逐字一致。运行方实现它，入口统一为 `/api/internal/v1/knowbot-runtime/test-runs`。10-30 加接口 `POST …/test-runs/{run_id}/cancel`（作者撤回交付、审成不过时停平台重跑，回 RunResultV1；schema 不变，运行方待实现，没实现时 knowlab 照样撤授权、记平台出错） |

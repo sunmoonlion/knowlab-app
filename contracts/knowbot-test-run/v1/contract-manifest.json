@@ -2,9 +2,11 @@
   "contract": "knowbot-test-run",
   "major_version": 1,
   "schemas": {
-    "test-run-answers.schema.json": "31b23135b2c8d608ca0f32c2d36cccf2353d0ab99c04e572fc739e33101214f2",
+    "test-run-answers.schema.json": "5ef844bba113218c558b11ca4bd1c220b032deb95023abbcc7ec5b6b05b2e799",
     "test-run-case-outputs.schema.json": "d36d9ade7a030b5b76a7344112e88d1a12ef1275eb406c10e1a3f12ac17203eb",
     "test-run-request.schema.json": "800592edc6819563b04fbdeecca5634220f865403e4c77e614083aa73bb5437a",
-    "test-run-result.schema.json": "4e0b453ac138ada7d0a0202fe8a073ab97b37917f7456187e9b34e85f8ea973e"
+    "test-run-result.schema.json": "798f990a96922f96d510d7b03663b5f01a29ef9a6c81190f258fafd10b31a84e",
+    "trial-permission-decision.schema.json": "354f0e6420b5ab0753e858d1d2e83d0b0ce37d158e9cc0fee6e17f0978291329",
+    "trial-permission.schema.json": "33fea4a3fcbfe74311368217cc0aa252fd389767ad20127e2d35fc8c5c4ab2fc"
   }
 }
