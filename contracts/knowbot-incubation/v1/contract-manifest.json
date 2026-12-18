@@ -2,7 +2,7 @@
   "contract": "knowbot-incubation",
   "major_version": 1,
   "schemas": {
-    "incubation-request.schema.json": "ee7fa0ff94eabc16313f6622bfe30765569b1170405898819bde50a56df3bc29",
+    "incubation-request.schema.json": "05667be0b98a761afc939c258ad5666c65555217248d36847ef84a372f9e060d",
     "incubation-result.schema.json": "d52c6c6f611fee026a0e9b63ee8a18de2e0bb18d1cd37c104a80be5e4b0e9884"
   }
 }
