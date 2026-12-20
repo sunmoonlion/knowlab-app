@@ -1555,35 +1555,17 @@
       "additionalProperties": false,
       "properties": {
         "asset_id": {
-          "anyOf": [
-            {
-              "type": "string"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "default": null,
-          "title": "Asset Id"
+          "format": "uuid",
+          "title": "Asset Id",
+          "type": "string"
         },
         "asset_revision": {
-          "anyOf": [
-            {
-              "minimum": 1,
-              "type": "integer"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "default": null,
-          "title": "Asset Revision"
+          "minimum": 1,
+          "title": "Asset Revision",
+          "type": "integer"
         },
         "kind": {
-          "enum": [
-            "registered_instruction",
-            "skill_instruction"
-          ],
+          "const": "skill_instruction",
           "title": "Kind",
           "type": "string"
         },
@@ -1605,6 +1587,8 @@
         }
       },
       "required": [
+        "asset_id",
+        "asset_revision",
         "kind",
         "source",
         "entry",
