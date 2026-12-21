@@ -6,7 +6,7 @@
     "definition.schema.json": "68bbbecda746b7e425bddf116929fcbb806110c5a18b2c6803266216081bc430",
     "execution-decision.schema.json": "509c6d5ec8e7d236ce1f7bb8330b1a4b1a5e5d33ddae61bc06d5b3e2d0c40834",
     "execution-request.schema.json": "8bc5b646f4468b23215181a1ab6f5ad0033fa5f156427bccb31b7e9e6707adb3",
-    "execution-result.schema.json": "1b65229b3dc8223402bbed1261678b3ed712d7776b3c861772a9652f6e691afb",
+    "execution-result.schema.json": "c6426829d0ed9913cac5e3502538c132e3c839feda8bf415d4972ebb2fcc107d",
     "model-preview.schema.json": "0bc01a0c500fd9f900ed2689b926cd25c2d78ca05729316f7231100e1a4010bd",
     "model-review.schema.json": "60bb89bf3439b20fe728309b9802207a52080c682bab21d0367a94b016e8a5ba",
     "partial-delivery-request.schema.json": "7ce6bc0b9a6aa1d94c12ec6a4e8fe00de7c3e3ddca3768e39c7ef2efd344441f",
