@@ -1,0 +1,7 @@
+{
+  "client_sha256": "3fba304c84f9b348be2a3962d0f0ba14585c1047b6308887f89dc28f116657e4",
+  "contract": "knowbase/method-holdings/v1",
+  "messages_sha256": "62b8f0ac111a039d20477ca027685baeddf2507419b2219907c42ed2544ace8c",
+  "scope": "knowbase:user-data-directory",
+  "source": "author"
+}
