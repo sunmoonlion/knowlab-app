@@ -3,7 +3,7 @@
   "components/common/specialty-filters.tsx": "f41821bc1e70bef1ab511b70be8fe8aac33c592c96ebf83c128346a29d416ab5",
   "components/common/specialty-picker.tsx": "e929786af5ee8a65152085d1c3b220386c63589e8c62b8cf1139db538aebba54",
   "contract": "knowbase/specialty-display/v1",
-  "contracts/specialty.ts": "627e10fd0a79e189572528a785eafa4c6024eed68c7a27f5ffa0791f22453881",
+  "contracts/specialty.ts": "a2bd457fc4984fe3bf2cf08755f63db72c56f9472b7cc0480fb7eda14666a742",
   "specialty_en": "cd4fe06cc2851d51e890caab4ba4eab5a1ccea9c103d9a95131a659af92be1eb",
   "specialty_zh-CN": "cd14f6a639f7b552a2de5bf4ed3be219290306a46814f173d51d7e8f32b23bea"
 }
