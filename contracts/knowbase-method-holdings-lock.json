@@ -2,12 +2,8 @@
   "classification_model_sha256": "461c095b846103ddb9b6f30fda187350245a318f46b0fa5f202eef040af4a4b3",
   "classification_sha256": "c6fcafb180946dd395e732eddc817a7e2102b41b4e5ad9fefcf4bd0b17993b17",
   "client_sha256": "3fba304c84f9b348be2a3962d0f0ba14585c1047b6308887f89dc28f116657e4",
-  "components/common/specialty-picker.tsx": "49ada1d01e4ab10dd2f702d9a99f5256ffc9487ce44d9f9dbbfc5b688a0710ca",
   "contract": "knowbase/method-holdings/v1",
-  "contracts/specialty.ts": "6bb204314ab5ba07eb94f148d01e7f0c829bf4323c31f5149343d2a7a4e6aa2c",
   "messages_sha256": "62b8f0ac111a039d20477ca027685baeddf2507419b2219907c42ed2544ace8c",
   "scope": "knowbase:user-data-directory",
-  "source": "author",
-  "specialty_en": "f9bc027120a72cfb52615d87695d3711dd8b1e89ca30506e174a62b1d1f0b4de",
-  "specialty_zh-CN": "b1421fa855bba6855bfe8cfd18d369e93aaf67eb863d8db035e3d3c599b296b5"
+  "source": "author"
 }
