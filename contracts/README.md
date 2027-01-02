@@ -12,6 +12,8 @@
 | `knowfeed-supply-status-lock.json` | 接收方（锁） | knowfeed 推需求状态 `knowfeed-supply-status/v1`（真源 `knowfeed-app/contracts/supply-status/v1/`，SDD 0045 第 2.5 节）。接收入口 `POST /api/internal/v1/knowfeed/demand-status`，服务关系 `supply-status`（scope `knowlab:supply-status`，只认 knowfeed）；收到后让等补采的测试马上重解析接着走。模型 `app/domain/knowbots/supply_status.py`，锁测试核摘要与结构 |
 | `knowbase-data-request-lock.json` | 调用方（锁） | 一样数据的描述 `data-request/v1`，真源在 `knowbase-app/contracts/data-request/v1/`；测试时第 0 步按它提出要哪些数据、作者确认成测试集（块 7）。模型在 `app/domain/knowbots/data_request.py`，`tests/test_knowbot_contract_locks.py` 核锁与真源、本仓生成的 schema 与真源一致（不计说明文字）。10-28 起清单 v2 不再有数据需求声明（decisions ⑭），取代原 `knowbase-data-needs-lock.json` |
 
+试跑遵循 [KnowBase 选版与核验要求](../../knowbase-app/contracts/README.md#evidence-for-a-requested-edition)。按清单号和修订确认，只绑定符合本次要求的版次。待核或缺少读法均不能自动购买。接收授权须核对原任务、用途、执行者和清单修订。
+
 不在本仓放 knowmart schema 的副本。并列检出 `knowmart-app` 时，后端测试 `tests/test_knowbot_contract_locks.py` 核锁与提供方一致，并用提供方 schema 校验本仓的样例清单。
 
 2026-11-02 WP-10 开发契约（尚未发布）：旧工作稿继续编译 v2；显式 `planning` 编译动态 `knowbot-manifest/v3`，新增 `knowmart-knowbot-manifest-v3-lock.json`。目录内部由 knowbench 提供 `contracts/dynamic-methods/v1/catalog.schema.json`，本仓以 `knowbench-dynamic-methods-lock.json` 锁定，`tests/test_dynamic_methods.py` 检查真实编译输出、摘要锁及导入往返。方法单元属于作者版本，任务计划不进清单。运行方执行入口在 WP-10 单元 3 完成前拒绝 v3，不能作为已可运行专家发布。
